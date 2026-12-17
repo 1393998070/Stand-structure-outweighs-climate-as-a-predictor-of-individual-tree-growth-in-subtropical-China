@@ -40,4 +40,4 @@ parties, including reviewers and editors. The coordinate-free aggregate derived
 products needed to inspect every reported result accompany this deposit in  
 `04_数据归档/` (see its `README.md`).
 
-**DOI 占位：【投稿/发表时回填 ScienceDB 归档 DOI】；GitHub 仓库 URL 【待作者填写】**
+
